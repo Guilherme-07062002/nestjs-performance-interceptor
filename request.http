@@ -1,0 +1,13 @@
+# basic health check
+GET http://localhost:3000 HTTP/1.1
+content-type: application/json
+
+###
+# calculate fibonnaci without worker microservice
+GET http://localhost:3000/fibonnaci/40 HTTP/1.1
+content-type: application/json
+
+###
+# calculate fibonnaci using worker microservice
+GET http://localhost:3000/fibonnaci/worker/40 HTTP/1.1
+content-type: application/json
